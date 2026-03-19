@@ -1,0 +1,60 @@
+@import "tailwindcss";
+
+:root {
+  --brand-dark: #1B3A4B;
+  --brand-green: #0D6E4F;
+  --brand-teal: #2196A4;
+  --brand-amber: #D4A03C;
+  --brand-light: #F5F7F4;
+  --text-primary: #1A1D1F;
+  --text-secondary: #6F767E;
+  --text-muted: #9A9FA5;
+}
+
+@theme inline {
+  --color-background: var(--brand-light);
+  --color-foreground: var(--text-primary);
+  --font-sans: var(--font-inter);
+  --font-serif: var(--font-dm-serif);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  background: var(--brand-light);
+  color: var(--text-primary);
+}
+
+/* Heading utility */
+.heading-serif {
+  font-family: var(--font-dm-serif), Georgia, serif;
+  font-weight: 400;
+  letter-spacing: -0.01em;
+}
+
+/* Card style */
+.card {
+  background: #fff;
+  border: 1px solid #e5e7e3;
+  border-radius: 12px;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.04);
+}
+
+/* Form inputs */
+input[type="text"],
+input[type="email"],
+input[type="password"],
+input[type="number"],
+input[type="date"],
+select {
+  font-family: var(--font-inter), sans-serif;
+  font-size: 0.9375rem;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: #c4c8c0; border-radius: 3px; }
+::-webkit-scrollbar-thumb:hover { background: #9a9e96; }
